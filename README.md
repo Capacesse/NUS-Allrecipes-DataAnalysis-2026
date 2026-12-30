@@ -1,5 +1,8 @@
 # AllRecipes Data Analysis Project by Cooks
 
+## **A second look:** 
+[Recipe-Analysis-Revisited-2026](https://github.com/Capacesse/Recipe-Analysis-Revisited-2026) checks this analysis, repairs the data and shows which of our conclusions hold.
+
 ## Overview
 This repository contains the code and analysis for our group project exploring the TidyTuesday AllRecipes dataset. Our primary research objective is to identify the actionable zone for home cooks. By analysing variables such as total cooking time, serving sizes, and the number of ingredients, we seek to understand how recipe complexity and effort influence both community engagement (total ratings) and overall satisfaction (average rating).
 
