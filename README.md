@@ -21,3 +21,10 @@ To run this analysis on your local machine, ensure you have Python installed and
    ```bash
    git clone https://github.com/Capacesse/NUS-Allrecipes-DataAnalysis-2026.git
    cd NUS-Allrecipes-DataAnalysis-2026
+   ```
+
+2. **Install the packages and open the notebook:**
+   ```bash
+   pip install -r requirements.txt
+   jupyter notebook main_project.ipynb
+   ```
